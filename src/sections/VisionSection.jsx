@@ -20,7 +20,7 @@ const VisionSection = () => {
 
           <div className="relative">
             <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] shadow-[0_24px_60px_rgba(38,58,50,0.14)] sm:aspect-[16/10] lg:aspect-[4/5]">
-              <img src="/eldeco/gallery/accolade.jpg" alt="Architecture and landscape at Eldeco Echoes of Eden" className="h-full w-full object-cover" />
+              <img src="/eldeco/gallery/vision.jpg" alt="Architecture and landscape at Eldeco Echoes of Eden" className="h-full w-full object-cover" />
               <div className="absolute inset-0 bg-gradient-to-t from-[#263a32]/55 via-transparent to-transparent" />
               <p className="absolute bottom-7 left-7 max-w-xs font-playfair text-2xl leading-tight text-white sm:bottom-9 sm:left-9 sm:text-3xl">A home that gives your day room to unfold.</p>
             </div>
