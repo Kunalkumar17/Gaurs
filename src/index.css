@@ -26,3 +26,19 @@ body { background: var(--eden-ivory); color: var(--eden-ink); }
 .bg-gray-50 { background-color: var(--eden-cream); }
 
 ::selection { background: var(--eden-mint); color: var(--eden-ink); }
+
+/* Keep display headlines elegant rather than oversized on compact screens. */
+@media (max-width: 639px) {
+  h1[class*="text-5xl"],
+  h1[class*="text-6xl"] {
+    font-size: 2.5rem !important;
+    line-height: 1 !important;
+  }
+
+  h2[class*="text-5xl"],
+  h2[class*="text-6xl"],
+  h2[class*="text-7xl"] {
+    font-size: 2.25rem !important;
+    line-height: 1.08 !important;
+  }
+}

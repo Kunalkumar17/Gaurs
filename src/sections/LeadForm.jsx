@@ -32,14 +32,14 @@ const LeadForm = () => {
   };
 
   return (
-    <div id="contact-form" className="bg-white py-2 px-4 border-b w-full scroll-mt-24">
-      <div className="w-full mx-auto bg-gray-50 p-8 rounded-2xl shadow-sm">
+    <div id="contact-form" className="w-full scroll-mt-24 border-b border-[#79b990]/20 bg-[#fbfff8] px-4 py-4 sm:px-6 sm:py-6">
+      <div className="mx-auto w-full max-w-7xl rounded-2xl border border-[#79b990]/25 bg-[#efffec]/70 p-5 shadow-[0_10px_30px_rgba(38,58,50,0.06)] sm:p-8">
         
-        <h2 className="text-2xl font-semibold text-center mb-2">
+        <h2 className="mb-2 text-center font-playfair text-3xl font-semibold text-[#263a32] sm:text-4xl">
           Get More Details
         </h2>
 
-        <p className="text-gray-500 text-center mb-8">
+        <p className="mb-6 text-center text-sm text-[#506159] sm:mb-8 sm:text-base">
           Fill the form and our team will contact you shortly.
         </p>
 
@@ -54,7 +54,7 @@ const LeadForm = () => {
             required
             value={formData.name}
             onChange={handleChange}
-            className="md:col-span-1 border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-black"
+            className="h-12 rounded-xl border border-[#79b990]/35 bg-white px-4 text-sm outline-none focus:border-[#387154] focus:ring-2 focus:ring-[#ccffcc]"
           />
 
           <input
@@ -64,7 +64,7 @@ const LeadForm = () => {
             required
             value={formData.email}
             onChange={handleChange}
-            className="md:col-span-1 border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-black"
+            className="h-12 rounded-xl border border-[#79b990]/35 bg-white px-4 text-sm outline-none focus:border-[#387154] focus:ring-2 focus:ring-[#ccffcc]"
           />
 
           <input
@@ -74,13 +74,13 @@ const LeadForm = () => {
             required
             value={formData.phone}
             onChange={handleChange}
-            className="md:col-span-1 border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-black"
+            className="h-12 rounded-xl border border-[#79b990]/35 bg-white px-4 text-sm outline-none focus:border-[#387154] focus:ring-2 focus:ring-[#ccffcc]"
           />
 
           <button
             type="submit"
             disabled={loading}
-            className="md:col-span-1 bg-black text-white rounded-lg px-3 py-2 hover:bg-gray-900 transition"
+            className="h-12 rounded-xl bg-[#ccffcc] px-4 text-xs font-bold uppercase tracking-[0.14em] text-[#263a32] transition hover:bg-white hover:shadow-md"
           >
             {loading ? "Submitting..." : "Submit"}
           </button>

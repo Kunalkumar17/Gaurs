@@ -39,14 +39,14 @@ const architects = [
 ];
 
 const ArchitectSection = () => {
-  const [ref, isVisible] = useScrollAnimation();
+  const [ref] = useScrollAnimation();
 
   return (
     <section
       ref={ref}
       className="relative py-20 bg-[#f3e6c9] overflow-hidden"
     >
-        <div className="text-center mb-24">
+        <div className="mb-14 text-center sm:mb-24">
   <h2 className="font-playfair text-5xl md:text-6xl font-bold text-gray-900 mb-6">
     Design & Landscape Visionaries
   </h2>
@@ -57,11 +57,11 @@ const ArchitectSection = () => {
 </div>
       <div className="absolute inset-0 opacity-10 bg-[url('/pattern.png')] bg-cover"></div>
 
-      <div className="container mx-auto px-6 relative z-10 space-y-32">
+      <div className="container mx-auto px-6 relative z-10 space-y-20 sm:space-y-32">
         {architects.map((arch, index) => (
           <div
             key={index}
-            className="grid md:grid-cols-[1.2fr_0.8fr] gap-16 items-center"
+            className="grid items-center gap-10 md:grid-cols-[1.2fr_0.8fr] md:gap-16"
           >
             {/* TEXT SIDE */}
             <div className={index % 2 !== 0 ? "md:order-2" : ""}>
@@ -100,15 +100,15 @@ const ArchitectSection = () => {
                 index % 2 !== 0 ? "md:order-1" : ""
               }`}
             >
-              <div className="w-[70%] rounded-3xl overflow-hidden shadow-[0_25px_50px_rgba(0,0,0,0.15)] bg-[#e9dcc0] p-6">
+              <div className="w-full overflow-hidden sm:w-[80%] md:w-[70%]">
                 <img
                   src={arch.image}
                   alt={arch.name}
-                  className="w-full h-auto object-cover"
+                  className="aspect-[4/3] w-full object-cover sm:aspect-auto"
                 />
               </div>
 
-              <div className="mt-6 text-center md:text-left">
+              <div className="mt-5 text-center md:text-left">
                 <h5 className="font-playfair text-2xl font-bold text-gray-900">
                   {arch.name}
                 </h5>

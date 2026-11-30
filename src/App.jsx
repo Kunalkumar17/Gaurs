@@ -28,7 +28,7 @@ const App = () => {
   }, []);
 
   return (
-    <main className="bg-white">
+    <main className="bg-white pb-[68px] md:pb-0">
       <Navigation scrollY={scrollY} />
 
       <section>

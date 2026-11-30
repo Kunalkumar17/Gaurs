@@ -7,12 +7,12 @@ const MobileContactBar = () => {
 
   return (
     <div className="fixed bottom-0 left-0 w-full z-50 md:hidden">
-      <div className="flex shadow-2xl border-t border-gray-200 bg-white">
+      <div className="flex border-t border-[#79b990]/30 bg-[#fbfff8] shadow-[0_-8px_28px_rgba(38,58,50,0.12)]">
 
         {/* CALL BUTTON */}
         <a
           href={`tel:+${phoneNumber}`}
-          className="w-1/2 flex items-center justify-center gap-2 py-4 bg-gray-900 text-white font-semibold tracking-wide"
+          className="flex w-1/2 items-center justify-center gap-2 border-r border-[#79b990]/30 py-4 text-xs font-bold uppercase tracking-[0.12em] text-[#387154]"
         >
           <Phone size={18} />
           Call Now
@@ -25,7 +25,7 @@ const MobileContactBar = () => {
           )}`}
           target="_blank"
           rel="noopener noreferrer"
-          className="w-1/2 flex items-center justify-center gap-2 py-4 bg-green-600 text-white font-semibold tracking-wide"
+          className="m-1 flex w-1/2 items-center justify-center gap-2 rounded-lg bg-[#ccffcc] py-3 text-xs font-bold uppercase tracking-[0.12em] text-[#263a32]"
         >
           <MessageCircle size={18} />
           WhatsApp
