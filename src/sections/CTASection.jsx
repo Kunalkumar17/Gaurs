@@ -3,7 +3,7 @@ import { CalendarDays, CheckCircle2, Download, Phone } from 'lucide-react';
 import useScrollAnimation from '../hooks/useScrollAnimation';
 
 const CTASection = () => {
-  const phoneNumber = '918745805409';
+  const phoneNumber = '917838486610';
   const whatsappMessage = 'Hi, I Need the Brochure';
   const [ref, isVisible] = useScrollAnimation();
   const [submitted, setSubmitted] = useState(false);
@@ -27,7 +27,7 @@ const CTASection = () => {
           <p className="mt-7 max-w-xl font-montserrat text-base leading-8 text-[#506159] sm:text-lg">Explore Eldeco Echoes of Eden at Sector 22D, Yamuna Expressway—and take the first step toward a more considered way of living.</p>
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
             <a href={`https://wa.me/${phoneNumber}?text=${encodeURIComponent(whatsappMessage)}`} target="_blank" rel="noopener noreferrer" className="inline-flex h-12 items-center justify-center gap-2 rounded-full border border-[#79b990] px-5 text-xs font-bold uppercase tracking-[0.13em] text-[#387154] transition hover:bg-[#ccffcc]/60"><Download size={15} /> Download brochure</a>
-            <a href={`tel:+${phoneNumber}`} className="inline-flex h-12 items-center justify-center gap-2 text-xs font-bold uppercase tracking-[0.13em] text-[#387154] transition hover:text-[#263a32]"><Phone size={15} /> +91 87458 05409</a>
+            <a href={`tel:+${phoneNumber}`} className="inline-flex h-12 items-center justify-center gap-2 text-xs font-bold uppercase tracking-[0.13em] text-[#387154] transition hover:text-[#263a32]"><Phone size={15} /> +{phoneNumber}</a>
           </div>
         </div>
 

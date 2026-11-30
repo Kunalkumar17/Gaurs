@@ -11,6 +11,7 @@ import AboutSection from "./AboutSection";
 import MobileContactBar from "./MobileContactBar";
 import ArchitectSection from "./ArchitectSection";
 import SitePlanSection from "./SitePlanSection";
+import PriceSection from "./PriceSection";
 
 export {
   HeroSection,
@@ -25,6 +26,7 @@ export {
   AboutSection,
   MobileContactBar,
   ArchitectSection,
-  SitePlanSection
+  SitePlanSection,
+  PriceSection
 
 };

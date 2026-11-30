@@ -5,13 +5,14 @@ const navLinks = [
   { name: 'About us', href: '#aboutus' },
   { name: 'Amenities', href: '#specifications' },
   { name: 'Floor plans', href: '#floor-plans' },
+  { name: 'Price', href: '#price' },
   { name: 'Location', href: '#location' },
 ];
 
 const Navigation = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-  const phoneNumber = '918745805409';
+  const phoneNumber = '917838486610';
   const whatsappMessage = 'Hi, I Need the Brochure';
   const lightSurface = isScrolled || isMobileMenuOpen;
 

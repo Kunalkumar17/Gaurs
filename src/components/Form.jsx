@@ -1,7 +1,7 @@
 import { CheckCircle2, FileText, X } from 'lucide-react';
 import { useState } from 'react';
 
-const Form = ({ onClose }) => {
+const Form = ({ onClose, title = 'Request your floor plan', description = 'Share your details and we’ll send the plan that best fits your needs.', submitLabel = 'Send me the floor plan' }) => {
   const [submitted, setSubmitted] = useState(false);
 
   const handleSubmit = (event) => {
@@ -23,7 +23,7 @@ const Form = ({ onClose }) => {
           </div>
         ) : (
           <>
-            <div className="pr-12"><span className="flex h-11 w-11 items-center justify-center rounded-full bg-[#ccffcc] text-[#387154]"><FileText size={21} strokeWidth={1.5} /></span><p className="mt-5 text-xs font-semibold uppercase tracking-[0.24em] text-[#387154]">Eldeco Echoes of Eden</p><h3 id="floor-plan-form-title" className="mt-2 font-playfair text-3xl font-semibold leading-tight text-[#263a32] sm:text-4xl">Request your floor plan</h3><p className="mt-3 font-montserrat text-sm leading-6 text-[#506159]">Share your details and we’ll send the plan that best fits your needs.</p></div>
+            <div className="pr-12"><span className="flex h-11 w-11 items-center justify-center rounded-full bg-[#ccffcc] text-[#387154]"><FileText size={21} strokeWidth={1.5} /></span><p className="mt-5 text-xs font-semibold uppercase tracking-[0.24em] text-[#387154]">Eldeco Echoes of Eden</p><h3 id="floor-plan-form-title" className="mt-2 font-playfair text-3xl font-semibold leading-tight text-[#263a32] sm:text-4xl">{title}</h3><p className="mt-3 font-montserrat text-sm leading-6 text-[#506159]">{description}</p></div>
 
             <form onSubmit={handleSubmit} className="mt-7 space-y-4">
               <div className="grid gap-4 sm:grid-cols-2">
@@ -32,7 +32,7 @@ const Form = ({ onClose }) => {
               </div>
               <div><label htmlFor="floor-email" className="mb-2 block text-xs font-semibold uppercase tracking-[0.12em] text-[#506159]">Email address</label><input id="floor-email" name="email" required type="email" autoComplete="email" placeholder="you@example.com" className="h-12 w-full rounded-xl border border-[#79b990]/35 bg-white px-4 text-sm outline-none transition placeholder:text-[#506159]/60 focus:border-[#387154] focus:ring-2 focus:ring-[#ccffcc]" /></div>
               <label className="flex cursor-pointer items-start gap-3 pt-1 text-xs leading-5 text-[#506159]"><input required type="checkbox" className="mt-0.5 h-4 w-4 shrink-0 accent-[#387154]" /><span>I agree to the Privacy Policy and consent to being contacted about Eldeco Echoes of Eden.</span></label>
-              <button type="submit" className="mt-2 flex h-12 w-full items-center justify-center rounded-full bg-[#ccffcc] px-5 text-xs font-bold uppercase tracking-[0.15em] text-[#263a32] transition hover:bg-[#b7f5b7] hover:shadow-[0_10px_24px_rgba(83,141,103,0.18)]">Send me the floor plan</button>
+              <button type="submit" className="mt-2 flex h-12 w-full items-center justify-center rounded-full bg-[#ccffcc] px-5 text-xs font-bold uppercase tracking-[0.15em] text-[#263a32] transition hover:bg-[#b7f5b7] hover:shadow-[0_10px_24px_rgba(83,141,103,0.18)]">{submitLabel}</button>
             </form>
           </>
         )}

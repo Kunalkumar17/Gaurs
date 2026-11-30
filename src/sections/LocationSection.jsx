@@ -3,7 +3,7 @@ import { Clapperboard, GraduationCap, MapPinned, Plane, Route, Trophy } from 'lu
 import useScrollAnimation from '../hooks/useScrollAnimation';
 
 const locations = [
-  { icon: Route, title: 'Yamuna Expressway', distance: '165 km', detail: 'A seamless NCR-to-Agra connection' },
+  { icon: Route, title: 'Yamuna Expressway', distance: '5 min', detail: 'A seamless NCR-to-Agra connection' },
   { icon: Plane, title: 'Noida International Airport', distance: '19 km', detail: 'As shown on the project location map' },
   { icon: Trophy, title: 'Jaypee Sports City', distance: '0.5 km', detail: 'As shown on the project location map' },
   { icon: GraduationCap, title: 'Galgotias University', distance: '5.9 km', detail: 'As shown on the project location map' },

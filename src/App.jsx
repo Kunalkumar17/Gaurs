@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import Navigation from "./components/Navigation";
+import PrivacyPolicy from "./PrivacyPolicy";
 
 import {
   HeroSection,
@@ -15,17 +16,22 @@ import {
   MobileContactBar,
   ArchitectSection,
   SitePlanSection,
+  PriceSection,
 } from "./sections";
-import LeadForm from "./sections/LeadForm";
 
 const App = () => {
   const [scrollY, setScrollY] = useState(0);
+  const currentPath = window.location.pathname.replace(/\/+$/, '') || '/';
 
   useEffect(() => {
     const handleScroll = () => setScrollY(window.scrollY);
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+
+  if (currentPath === "/privacy-policy") {
+    return <PrivacyPolicy />;
+  }
 
   return (
     <main className="bg-white pb-[68px] md:pb-0">
@@ -35,13 +41,6 @@ const App = () => {
         <HeroSection />
       </section>
 
-      <section>
-        <LeadForm />
-      </section>
-{/* 
-      <section>
-        <FeaturesGrid />
-      </section> */}
 
       <section>
         <VisionSection />
@@ -66,6 +65,8 @@ const App = () => {
       <section>
         <FloorPlansSection />
       </section>
+
+      <PriceSection />
 
 
       <section>
