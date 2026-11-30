@@ -10,6 +10,7 @@ import Footer from "./Footer";
 import AboutSection from "./AboutSection";
 import MobileContactBar from "./MobileContactBar";
 import ArchitectSection from "./ArchitectSection";
+import SitePlanSection from "./SitePlanSection";
 
 export {
   HeroSection,
@@ -23,6 +24,7 @@ export {
   Footer,
   AboutSection,
   MobileContactBar,
-  ArchitectSection
+  ArchitectSection,
+  SitePlanSection
 
 };

@@ -1,5 +1,20 @@
 import React from "react";
+import { Building2, Clock3, MapPin, Users } from "lucide-react";
 import useScrollAnimation from "../hooks/useScrollAnimation";
+
+const legacyStats = [
+  { number: "200+", label: "Landmark projects", icon: Building2 },
+  { number: "40+", label: "Years of trust", icon: Clock3 },
+  { number: "30,000+", label: "Happy families", icon: Users },
+  { number: "20+", label: "Cities across India", icon: MapPin },
+];
+
+const projects = [
+  { image: "/eldeco/gallery/accolade.jpg", title: "Eldeco Accolade", place: "Sohna, Gurugram" },
+  { image: "/eldeco/gallery/courtyard.jpg", title: "Eldeco Live by the Greens", place: "Noida" },
+  { image: "/eldeco/gallery/LiveByTheGreens.jpg", title: "Eldeco Centre", place: "Noida" },
+  { image: "/eldeco/gallery/peaksResidences.jpg", title: "Eldeco The Greens", place: "Lucknow" },
+];
 
 const AboutSection = () => {
   const [ref, isVisible] = useScrollAnimation();
@@ -8,118 +23,58 @@ const AboutSection = () => {
     <section
       ref={ref}
       id="aboutus"
-      className="relative py-20 bg-[#f3e6c9] overflow-hidden"
+      className="relative overflow-hidden bg-[#f3e6c9] py-20 sm:py-28"
     >
-      <div
-          className={`text-center mb-20 transition-all duration-1000 ${
-            isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-12"
-          }`}
-        >
-          <h2 className="font-playfair text-6xl md:text-7xl font-bold mb-6 text-gray-900 tracking-tight">
-            About Us
-          </h2>
-          <div className="w-40 h-[2px] bg-gradient-to-r from-transparent via-amber-600 to-transparent mx-auto mb-6"></div>
-        </div>
-      {/* Subtle pattern overlay */}
-      <div className="absolute inset-0 opacity-10 bg-[url('/pattern.png')] bg-cover"></div>
+      <div className="pointer-events-none absolute -left-32 top-24 h-80 w-80 rounded-full bg-emerald-900/5 blur-3xl" />
+      <div className="pointer-events-none absolute -right-24 bottom-12 h-72 w-72 rounded-full border border-emerald-900/10" />
+      <div className="absolute inset-0 opacity-[0.045] bg-[url('/pattern.png')] bg-cover" />
 
       <div className="container mx-auto px-6 relative z-10">
+        <div className={`mx-auto max-w-3xl text-center transition-all duration-700 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}>
+          <p className="mb-4 text-xs font-semibold uppercase tracking-[0.32em] text-emerald-800">A legacy of considered living</p>
+          <h2 className="font-playfair text-5xl font-bold tracking-tight text-gray-900 sm:text-6xl md:text-7xl">Eldeco Legacy</h2>
+          <div className="mx-auto mt-6 h-px w-24 bg-gradient-to-r from-transparent via-emerald-700 to-transparent" />
+          <p className="mt-7 font-montserrat text-base leading-8 text-gray-700 sm:text-lg">For over four decades, Eldeco has shaped homes and neighbourhoods where every detail makes life feel a little more effortless.</p>
+        </div>
 
-        {/* ====== STATS ====== */}
         <div
-          className={`grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 text-center mb-20 transition-all duration-1000 ${
-            isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-12"
+          className={`mt-14 grid grid-cols-2 overflow-hidden rounded-2xl border border-emerald-950/10 bg-white/45 shadow-[0_18px_55px_rgba(23,61,53,0.08)] backdrop-blur-sm md:grid-cols-4 transition-all delay-100 duration-700 ${
+            isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
           }`}
         >
-          {[
-            { number: "30+", label: "Years of Commitment" },
-            { number: "70+", label: "Projects Delivered" },
-            { number: "45,000+", label: "Possessions Given" },
-            { number: "75,000+", label: "Units Delivered" },
-            { number: "3 Lakh+", label: "Happy Customers" },
-            { number: "100 Million+", label: "Sq. Ft. Delivered" },
-          ].map((item, i) => (
-            <div key={i}>
-              <h3 className="text-4xl font-playfair font-bold text-amber-800 mb-2">
-                {item.number}
-              </h3>
-              <p className="text-sm uppercase tracking-wider text-gray-700">
-                {item.label}
-              </p>
+          {legacyStats.map(({ number, label, icon }) => (
+            <div key={label} className="group border-b border-emerald-950/10 p-5 text-center last:border-b-0 even:border-l even:border-emerald-950/10 md:border-b-0 md:border-l md:first:border-l-0 md:even:border-l md:p-7">
+              {React.createElement(icon, { "aria-hidden": true, className: "mx-auto mb-4 h-5 w-5 text-emerald-800 transition-transform duration-300 group-hover:-translate-y-1", strokeWidth: 1.5 })}
+              <p className="font-playfair text-3xl font-bold leading-none text-emerald-900 sm:text-4xl">{number}</p>
+              <p className="mt-3 text-[10px] font-semibold uppercase tracking-[0.14em] text-gray-600 sm:text-xs">{label}</p>
             </div>
           ))}
         </div>
 
-        {/* ====== BRAND STATEMENT ====== */}
-        <div
-          className={`text-center mb-16 transition-all duration-1000 delay-200 ${
-            isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-12"
-          }`}
-        >
-          <h2 className="text-5xl md:text-6xl font-playfair font-bold text-gray-900 mb-6">
-            A Legacy of Unrivalled Luxury
-          </h2>
-
-          <p className="max-w-3xl mx-auto text-lg text-gray-700 leading-relaxed font-montserrat">
-            At Gaurs Group, we create living spaces that breathe beauty and
-            luxury. Our impeccably designed homes craft lifestyles of elegance
-            and distinction. Each development is a testament to our commitment
-            to excellence — built for timeless experiences and cherished
-            memories.
-          </p>
-        </div>
-
-        {/* ====== BUSINESS VERTICALS ====== */}
-        <div className="text-center mb-20">
-          <div className="flex flex-wrap justify-center gap-6 text-sm tracking-widest text-gray-800 uppercase">
-            {[
-              "Real Estate",
-              "Retail",
-              "Education",
-              "Hotels",
-              "NBFC",
-              "Contracting",
-              "Sports",
-              "Energy",
-            ].map((item, i) => (
-              <span key={i} className="relative">
-                {item}
-              </span>
-            ))}
+        <div className={`mt-20 grid items-center gap-10 lg:grid-cols-[1fr_1.2fr] lg:gap-16 transition-all delay-200 duration-700 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}>
+          <div className="rounded-2xl border border-[#79b990]/40 bg-[#efffec] p-8 text-[#263a32] shadow-xl sm:p-10">
+            <p className="text-xs font-semibold uppercase tracking-[0.28em] text-[#387154]">Luxury by Eldeco</p>
+            <h3 className="mt-5 font-playfair text-4xl font-semibold leading-tight sm:text-5xl">An address in harmony with its surroundings.</h3>
+            <div className="mt-8 flex items-start gap-4 border-t border-[#79b990]/40 pt-6"><MapPin className="mt-0.5 h-5 w-5 shrink-0 text-[#387154]" strokeWidth={1.5} /><p className="font-montserrat text-sm leading-6 text-[#506159]">Echoes of Eden, Sector 22D<br />Yamuna Expressway, Greater Noida</p></div>
+          </div>
+          <div>
+            <p className="text-xs font-semibold uppercase tracking-[0.28em] text-emerald-800">Our philosophy</p>
+            <h3 className="mt-4 font-playfair text-3xl font-semibold leading-tight text-gray-900 sm:text-4xl">Spaces made for the life you imagine.</h3>
+            <p className="mt-5 max-w-xl font-montserrat text-base leading-8 text-gray-700">From enduring architecture to generous green spaces, our homes bring together thoughtful planning and a quiet sense of belonging.</p>
+            <div className="mt-7 flex flex-wrap gap-x-6 gap-y-3 text-xs font-semibold uppercase tracking-[0.14em] text-emerald-900"><span>Thoughtful design</span><span className="text-emerald-700/50">•</span><span>Enduring value</span><span className="text-emerald-700/50">•</span><span>Connected communities</span></div>
           </div>
         </div>
 
-        {/* ====== PROJECT SHOWCASE ====== */}
-        <div
-          className={`transition-all duration-1000 delay-300 ${
-            isVisible ? "opacity-100 scale-100" : "opacity-0 scale-95"
-          }`}
-        >
-          <h3 className="text-center text-3xl font-playfair font-semibold mb-12 text-gray-900">
-            Iconic Developments
-          </h3>
-
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 items-center">
-            <img
-              src="/legacy.jpg"
-              alt="Legacy by Gaurs"
-              className="mx-auto h-30 md:h-40 object-contain transition"
-            />
-            <img
-              src="/trecento.jpg"
-              alt="Trecento Residences"
-              className="mx-auto h-30 md:h-40 object-contain transition"
-            />
-            <img
-              src="/islands.jpg"
-              alt="The Islands"
-              className="mx-auto h-30 md:h-40 object-contain transition"
-            />
-            <img
-              src="/nyc.jpg"
-              alt="Gaur NYC Residences"
-              className="mx-auto h-30 md:h-40 object-contain transition"
-            />
+        <div className={`mt-24 transition-all delay-300 duration-700 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}>
+          <div className="mb-9 flex flex-wrap items-end justify-between gap-4"><div><p className="text-xs font-semibold uppercase tracking-[0.28em] text-emerald-800">A selection of our work</p><h3 className="mt-3 font-playfair text-3xl font-semibold text-gray-900 sm:text-4xl">Marquee projects</h3></div><p className="max-w-xs font-montserrat text-sm leading-6 text-gray-600">Homes and communities crafted around the people who live in them.</p></div>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {projects.map((project) => (
+              <article key={project.title} className="group relative aspect-[4/5] overflow-hidden rounded-xl bg-emerald-950 shadow-md">
+                <img src={project.image} alt={project.title} className="h-full w-full object-cover transition duration-700 group-hover:scale-110" />
+                <div className="absolute inset-0 bg-gradient-to-t from-emerald-950 via-emerald-950/20 to-transparent" />
+                <div className="absolute inset-x-0 bottom-0 p-5 text-white"><p className="font-playfair text-xl font-semibold">{project.title}</p><p className="mt-1 text-xs tracking-wide text-white/70">{project.place}</p></div>
+              </article>
+            ))}
           </div>
         </div>
 

@@ -32,7 +32,7 @@ const LeadForm = () => {
   };
 
   return (
-    <div className="bg-white py-2 px-4 border-b w-full">
+    <div id="contact-form" className="bg-white py-2 px-4 border-b w-full scroll-mt-24">
       <div className="w-full mx-auto bg-gray-50 p-8 rounded-2xl shadow-sm">
         
         <h2 className="text-2xl font-semibold text-center mb-2">

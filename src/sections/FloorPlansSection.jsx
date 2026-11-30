@@ -15,26 +15,20 @@ const FloorPlansSection = () => {
 
     const floorPlans = {
       '3bhk': {
-        title: '3 BHK Floor Plan',
-        description: 'Spacious 3 bedroom layout with modern design',
-        image: '/floor-plans/3bhk.jpg' // Placeholder - replace with actual image
+        title: '3 BHK + 2T Floor Plan',
+        description: 'Actual floor plan from the Eldeco Echoes of Eden sales deck.',
+        image: '/eldeco/plans/floor-plan-3bhk-2t.png'
       },
       '4bhk': {
-        title: '4 BHK Floor Plan',
-        description: 'Luxurious 4 bedroom residence with premium amenities',
-        image: '/floor-plans/4bhk.jpg' // Placeholder - replace with actual image
-      },
-      'roof': {
-        title: 'Roof Plan',
-        description: 'Exclusive rooftop amenities and layout',
-        image: '/floor-plans/roofplan.webp' // Placeholder - replace with actual image
+        title: '3 BHK + 3T Floor Plan',
+        description: 'Actual floor plan from the Eldeco Echoes of Eden sales deck.',
+        image: '/eldeco/plans/floor-plan-3bhk-3t.png'
       },
     };
 
     const planTypes = [
-      { key: '3bhk', label: '3 BHK', icon: '🏠' },
-      { key: '4bhk', label: '4 BHK', icon: '🏛️' },
-      { key: 'roof', label: 'Roof Plan', icon: '🏗️' },
+      { key: '3bhk', label: '3 BHK + 2T', icon: '🏠' },
+      { key: '4bhk', label: '3 BHK + 3T', icon: '🏛️' },
     ];
 
     const Stat = ({ value, label }) => (
@@ -96,7 +90,7 @@ const FloorPlansSection = () => {
 
   {/* Base Image */}
   <div
-    className="relative w-full aspect-[4/3] overflow-hidden rounded-[12px] bg-white shadow-sm blur-100"
+    className="relative w-full border-2 overflow-hidden rounded-[12px] bg-white shadow-sm blur-xs"
     onMouseMove={(e) => {
       const rect = e.currentTarget.getBoundingClientRect();
       const x = e.clientX - rect.left;
@@ -118,14 +112,18 @@ const FloorPlansSection = () => {
     <img
   src={floorPlans[selectedPlan].image}
   alt=""
-  onClick={() => setShowForm(true)}
+  onClick={() => setPreview({ visible: true, bgX: 50, bgY: 50 })}
   onContextMenu={(e) => e.preventDefault()}
   onDragStart={(e) => e.preventDefault()}
   draggable={false}
-  className="w-full h-full object-contain cursor-pointer blur-md"
+  className="w-full h-full object-contain cursor-pointer scale-110"
 />
   </div>
-
+    <div className="absolute inset-0 bg-[#263a32]/25 flex items-center justify-center p-6 rounded-lg">
+      <button type="button" onClick={() => setShowForm(true)} className="bg-white text-[#263a32] px-7 py-4 font-semibold uppercase tracking-widest text-sm shadow-lg hover:bg-[#ccffcc] hover:text-[#263a32] transition-colors rounded-lg">
+         View Floor Plan
+      </button>
+    </div>
 </div>
 
 
@@ -144,27 +142,20 @@ const FloorPlansSection = () => {
 
             {selectedPlan === '3bhk' && (
               <>
-                <Stat value="3" label="Bedrooms" />
-                <Stat value="3" label="Bathrooms" />
-                <Stat value="1,800+" label="Sq. Ft." />
+                <Stat value="1550" label="Super Area (Sq. Ft.)" />
+                <Stat value="870.70" label="Carpet Area (Sq. Ft.)" />
+                <Stat value="218.40" label="Balcony Area (Sq. Ft.)" />
               </>
             )}
 
             {selectedPlan === '4bhk' && (
               <>
-                <Stat value="4" label="Bedrooms" />
-                <Stat value="4" label="Bathrooms" />
-                <Stat value="2,400+" label="Sq. Ft." />
+                <Stat value="1850" label="Super Area (Sq. Ft.)" />
+                <Stat value="1056.81" label="Carpet Area (Sq. Ft.)" />
+                <Stat value="326.40" label="Balcony Area (Sq. Ft.)" />
               </>
             )}
 
-            {selectedPlan === 'roof' && (
-              <>
-                <Stat value="Premium" label="Amenities" />
-                <Stat value="360°" label="Views" />
-                <Stat value="Exclusive" label="Access" />
-              </>
-            )}
           </div>
 
           {/* Download Button */}

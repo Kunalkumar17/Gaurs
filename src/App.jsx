@@ -14,6 +14,7 @@ import {
   AboutSection,
   MobileContactBar,
   ArchitectSection,
+  SitePlanSection,
 } from "./sections";
 import LeadForm from "./sections/LeadForm";
 
@@ -55,12 +56,17 @@ const App = () => {
       </section>
 
       <section>
-        <FloorPlansSection />
+        <ArchitectSection />
       </section>
 
       <section>
-        <ArchitectSection />
+        <SitePlanSection />
       </section>
+
+      <section>
+        <FloorPlansSection />
+      </section>
+
 
       <section>
         <LocationSection />

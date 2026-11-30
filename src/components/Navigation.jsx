@@ -36,13 +36,10 @@ const Navigation = () => {
         <div className="flex items-center justify-between h-18">
           
           {/* Logo */}
-          <img
-          src="/logo.png"
-          alt="Gaur Butterfly Logo"
-          className={`h-10 w-auto transition-all duration-300 ${
-            isScrolled ? 'filter-none' : 'md:brightness-0 md:invert'
-          }`}
-        />
+          <a href="#aboutus" className={`leading-none transition-colors duration-300 ${isScrolled ? "text-emerald-700" : "text-white"}`}>
+            <span className="block text-xl font-bold tracking-tight">ELDECO</span>
+            <span className="block font-playfair text-sm">Echoes of Eden</span>
+          </a>
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-12">
@@ -69,9 +66,10 @@ const Navigation = () => {
           )}`}
             target="_blank"
             rel="noopener noreferrer"
-              className="ml-6 border border-amber-500 text-amber-500 px-6 py-2 uppercase text-sm tracking-widest hover:bg-amber-500 hover:text-white transition-all duration-300 flex items-center gap-2"
+              className={`ml-6 border text-white px-6 py-2 uppercase text-sm tracking-widest hover:bg-amber-500 hover:text-black transition-all duration-300 flex items-center gap-2
+              ${isScrolled ? "border-amber-500 text-amber-500" : "text-white"}`}
             >
-              <Download size={16} />
+              <Download size={16} className="" />
               Brochure
             </a>
           </div>

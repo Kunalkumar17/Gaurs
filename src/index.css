@@ -1,3 +1,28 @@
         
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Montserrat:wght@300;400;500;600;700&display=swap');
         @import "tailwindcss";
+
+/* One calm palette across the site: ivory grounds, mint moments and leaf-green type. */
+:root {
+  --eden-ivory: #fbfff8;
+  --eden-cream: #efffec;
+  --eden-mint: #ccffcc;
+  --eden-leaf: #4f936d;
+  --eden-ink: #263a32;
+  --eden-muted: #587062;
+}
+
+body { background: var(--eden-ivory); color: var(--eden-ink); }
+
+/* Preserve the existing utility-driven layout while recolouring its UI. */
+.text-amber-500, .text-amber-600, .text-amber-700, .text-amber-800 { color: var(--eden-leaf); }
+.bg-amber-500, .bg-amber-600 { background-color: var(--eden-mint); }
+.border-amber-500, .border-amber-100, .hover\:border-amber-200:hover { border-color: var(--eden-leaf); }
+.hover\:bg-amber-500:hover { background-color: var(--eden-mint); }
+.hover\:text-amber-400:hover, .hover\:text-amber-500:hover, .hover\:text-amber-600:hover { color: var(--eden-leaf); }
+.via-amber-600 { --tw-gradient-via: var(--eden-leaf) var(--tw-gradient-via-position); }
+.bg-gray-900, .bg-black { background-color: var(--eden-ink); }
+.bg-\[\#f3e6c9\], .bg-\[\#f4f2ee\], .bg-\[\#e7e5df\], .bg-\[\#e9dcc0\] { background-color: var(--eden-ivory); }
+.bg-gray-50 { background-color: var(--eden-cream); }
+
+::selection { background: var(--eden-mint); color: var(--eden-ink); }

@@ -1,41 +1,42 @@
-import React from 'react'
+import React from 'react';
+import { ArrowUpRight, MapPin, Phone } from 'lucide-react';
 
-const Footer = () => {
-    return (
-      <footer className="bg-gray-900 text-white py-16">
-        <div className="container mx-auto px-6">
-          <div className="grid md:grid-cols-3 gap-12 mb-12">
-            <div>
-              <h3 className="font-playfair text-3xl font-bold mb-4 text-amber-500">Gaur Butterfly</h3>
-              <p className="text-gray-400 font-montserrat">Resort style living on Yamuna Expressway</p>
-            </div>
-            <div>
-              <h4 className="font-montserrat font-semibold mb-4 text-lg">Quick Links</h4>
-              <ul className="space-y-3 text-gray-400">
-                <li><a href="#aboutus" className="hover:text-amber-500 transition-colors font-montserrat">About</a></li>
-                <li><a href="#specifications" className="hover:text-amber-500 transition-colors font-montserrat">Floor Plans</a></li>
-                <li><a href="#floor-plans" className="hover:text-amber-500 transition-colors font-montserrat">Amenities</a></li>
-                <li><a href="#location" className="hover:text-amber-500 transition-colors font-montserrat">Location</a></li>
-              </ul>
-            </div>
-            <div> 
-              <h4 className="font-montserrat font-semibold mb-4 text-lg">Contact</h4>
-              <ul className="space-y-3 text-gray-400">
-                <li className="font-montserrat">Yamuna Expressway</li>
-                <li className="font-montserrat">Greater Noida, UP</li>
-                <li className="text-amber-500 font-montserrat font-semibold">+91 8745805409</li>
-              </ul>
-            </div>
-          </div>
-          <div className="border-t border-gray-800 pt-8 text-center">
-            <p className="text-gray-500 text-sm font-montserrat">
-              © 2024 Gaur Butterfly. All rights reserved. | RERA Registered
-            </p>
-          </div>
+const Footer = () => (
+  <footer className="border-t border-[#79b990]/40 bg-[#efffec] py-14 text-[#263a32] sm:py-16">
+    <div className="container mx-auto px-6">
+      <div className="grid gap-12 border-b border-[#79b990]/35 pb-12 md:grid-cols-[1.4fr_0.75fr_0.9fr]">
+        <div>
+          <p className="text-xs font-semibold uppercase tracking-[0.28em] text-[#387154]">Eldeco presents</p>
+          <h3 className="mt-4 font-playfair text-3xl font-semibold leading-tight sm:text-4xl">Echoes of Eden</h3>
+          <p className="mt-5 max-w-sm font-montserrat text-sm leading-7 text-[#506159]">A quiet, considered address shaped for a life surrounded by possibility.</p>
+          <a href="#location" className="mt-6 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.14em] text-[#387154] transition-colors hover:text-[#263a32]">Explore the location <ArrowUpRight size={15} /></a>
         </div>
-      </footer>
-    );
-  };
 
+        <div>
+          <h4 className="font-montserrat text-xs font-bold uppercase tracking-[0.18em] text-[#263a32]">Discover</h4>
+          <ul className="mt-5 space-y-3 font-montserrat text-sm text-[#506159]">
+            <li><a href="#aboutus" className="transition-colors hover:text-[#387154]">About Eldeco</a></li>
+            <li><a href="#floor-plans" className="transition-colors hover:text-[#387154]">Floor plans</a></li>
+            <li><a href="#specifications" className="transition-colors hover:text-[#387154]">Amenities</a></li>
+            <li><a href="#location" className="transition-colors hover:text-[#387154]">Location</a></li>
+          </ul>
+        </div>
 
-  export default Footer;
+        <div>
+          <h4 className="font-montserrat text-xs font-bold uppercase tracking-[0.18em] text-[#263a32]">Visit &amp; connect</h4>
+          <ul className="mt-5 space-y-4 font-montserrat text-sm leading-6 text-[#506159]">
+            <li className="flex gap-3"><MapPin className="mt-1 h-4 w-4 shrink-0 text-[#387154]" />Sector 22D, Yamuna Expressway<br />Greater Noida</li>
+            <li><a href="tel:+918745805409" className="flex items-center gap-3 transition-colors hover:text-[#387154]"><Phone className="h-4 w-4 text-[#387154]" />+91 87458 05409</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div className="flex flex-col gap-3 pt-7 text-xs font-montserrat text-[#506159] sm:flex-row sm:items-center sm:justify-between">
+        <p>© {new Date().getFullYear()} Eldeco Echoes of Eden. All rights reserved.</p>
+        <p>Designed for a life well lived.</p>
+      </div>
+    </div>
+  </footer>
+);
+
+export default Footer;

@@ -3,39 +3,38 @@ import useScrollAnimation from "../hooks/useScrollAnimation";
 
 const architects = [
   {
-    title: "Globally Recognized Icon of Indian Architecture",
-    subtitle: "The Enduring Legacy of Hafeez Contractor",
+    title: "Design Visionaries",
+    subtitle: "Principal Architect",
     description: [
-      "India’s most renowned architect and a Padma Bhushan awardee.",
-      "Revolutionized urban living with designs that balance innovation, functionality, and grandeur.",
-      "Work ranging from futuristic campuses to soaring high-rises.",
+      "ARCOP is a premier architectural and master planning firm in India since 1985.",
+      "Originating in Montreal, Canada.",
     ],
     works: [
-      "D Y Patil Sports Stadium, Navi Mumbai",
-      "Lavasa City, Pune",
-      "Turbhe Railway Station, Navi Mumbai",
+      "ITPO, Pragati Maidan, New Delhi",
+      "Medanta The Medicity, Gurgaon",
+      "Dubai Maritime City, Dubai",
+      "IGI Airport Terminal 3, New Delhi",
     ],
-    name: "Hafeez Contractor",
-    role: "Project Architect",
-    image: "/contracter.JPG",
+    name: "ARCOP",
+    role: "Principal Architect, Canada",
+    image: "/eldeco/visionaries/arcop.jpg",
   },
   {
-    title: "Transforming Modern Landscapes",
-    subtitle: "Landscape Architect",
+    title: "Landscape Visionaries",
+    subtitle: "Landscape Architecture + Planning",
     description: [
-      "Under the visionary leadership of Clint Owen, SCI has established a reputation for high quality professional planning and design.",
-      "Active projects across eight countries in Asia.",
-      "Providing diverse and site-specific design solutions for developers and architects.",
+      "ROHA Landscape Architecture + Planning.",
+      "The sales deck describes a team of 200+ professionals with a core team holding over 20 years of experience.",
     ],
     works: [
-      "Cap Ternay Resort & Spa, Seychelles",
-      "Embarcadero Park, Indonesia",
-      "Hsinchu Hsinpu Eco Community, Taiwan",
-      "Pantai Sentral Park, Malaysia",
+      "Taj Sawai, Ranthambore",
+      "Bharat Vandana Park, New Delhi",
+      "Aloft Hotel, Aerocity, New Delhi",
+      "National Rose Garden, Shantipath, New Delhi",
     ],
-    name: "Clint Owen",
-    role: "Design Director",
-    image: "/contracter2.JPG",
+    name: "ROHA",
+    role: "Landscape Architecture + Planning",
+    image: "/eldeco/visionaries/roha.jpg",
   },
 ];
 
@@ -49,12 +48,11 @@ const ArchitectSection = () => {
     >
         <div className="text-center mb-24">
   <h2 className="font-playfair text-5xl md:text-6xl font-bold text-gray-900 mb-6">
-    Architectural Excellence
+    Design & Landscape Visionaries
   </h2>
   <div className="w-40 h-[2px] bg-gradient-to-r from-transparent via-amber-600 to-transparent mx-auto mb-6"></div>
   <p className="max-w-2xl mx-auto text-gray-700 font-montserrat text-lg">
-    Designed by globally acclaimed architectural and landscape experts,
-    bringing innovation, elegance and timeless craftsmanship to every detail.
+    International design philosophies shaping refined living at Eldeco Echoes of Eden.
   </p>
 </div>
       <div className="absolute inset-0 opacity-10 bg-[url('/pattern.png')] bg-cover"></div>

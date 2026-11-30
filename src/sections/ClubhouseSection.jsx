@@ -5,12 +5,8 @@ const ClubhouseSection = () => {
   const [ref, isVisible] = useScrollAnimation();
 
   const features = [
-    "Double-height lobby with statement art",
-    "Art Deco inspired architecture",
-    "Signature Art Gallery",
-    "Five-level modern clubhouse",
-    "Instagram-worthy interiors",
-    "Curated aesthetics throughout",
+    "Prefunction hall", "Gym", "Box cricket", "Pool table room",
+    "Kids play area", "Double-height multipurpose hall",
   ];
 
   return (
@@ -29,13 +25,13 @@ const ClubhouseSection = () => {
           }`}
         >
           <h2 className="text-6xl md:text-7xl font-[Cormorant_Garamond] font-semibold tracking-wide mb-6">
-            The Biggest Clubhouse
+            Club Amenities
           </h2>
 
           <div className="w-16 h-[1px] bg-gray-600 mx-auto mb-6"></div>
 
           <p className="text-xl font-[Inter] font-light tracking-wide text-gray-400">
-            Of The Region
+            Spaces for recreation and gathering
           </p>
         </div>
 
@@ -52,10 +48,10 @@ const ClubhouseSection = () => {
           >
             <div className="mb-12">
               <div className="text-5xl font-[Cormorant_Garamond] font-semibold mb-4">
-                6,867 m²
+                Club
               </div>
               <p className="text-gray-400 font-[Inter] text-sm uppercase tracking-widest">
-                75,000 Sq. Ft. Spread Across Five Levels
+                As presented in the sales deck
               </p>
             </div>
 
@@ -81,8 +77,8 @@ const ClubhouseSection = () => {
           >
             <div className="relative overflow-hidden rounded-[24px] shadow-2xl">
               <img
-                src="/amenities/clubhouse.jpg" // Replace with your image path
-                alt="Clubhouse Interior"
+                src="/eldeco/gallery/club.jpg"
+                alt="Artistic impression of the club at Eldeco Echoes of Eden"
                 className="w-full h-[600px] object-cover transition-transform duration-1000 hover:scale-[1.03]"
               />
             </div>
@@ -97,20 +93,17 @@ const ClubhouseSection = () => {
             }`}
           >
             <h4 className="text-4xl font-[Cormorant_Garamond] font-semibold mb-8">
-              Art Deco Inspired Architecture
+              For Every Pace Of Life
             </h4>
 
             <div className="border-t border-gray-800 pt-8 space-y-6">
               <p className="text-gray-300 font-[Inter] leading-relaxed">
-                Inspired by the geometry, symmetry, and ornamental refinement
-                of the Art Deco movement, the clubhouse reflects architectural
-                discipline blended with contemporary elegance.
+                The club amenity programme includes a swimming pool, kids pool,
+                party hall, reading room, squash court and mini football court.
               </p>
 
               <p className="text-gray-300 font-[Inter] leading-relaxed">
-                Designed with clean lines, curated detailing, and thoughtful
-                spatial planning, it represents a seamless balance between
-                heritage and modern innovation.
+                Images are artistic impressions from the Eldeco Echoes of Eden sales deck.
               </p>
             </div>
           </div>
