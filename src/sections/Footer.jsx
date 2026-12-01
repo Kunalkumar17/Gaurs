@@ -27,7 +27,7 @@ const Footer = () => (
           <h4 className="font-montserrat text-xs font-bold uppercase tracking-[0.18em] text-[#263a32]">Visit &amp; connect</h4>
           <ul className="mt-5 space-y-4 font-montserrat text-sm leading-6 text-[#506159]">
             <li className="flex gap-3"><MapPin className="mt-1 h-4 w-4 shrink-0 text-[#387154]" />Sector 22D, Yamuna Expressway<br />Greater Noida</li>
-            <li><a href="tel:+917838486610F" className="flex items-center gap-3 transition-colors hover:text-[#387154]"><Phone className="h-4 w-4 text-[#387154]" />+91 7838486610</a></li>
+            <li><a href="tel:+917408816734" className="flex items-center gap-3 transition-colors hover:text-[#387154]"><Phone className="h-4 w-4 text-[#387154]" />+91 74088 16734</a></li>
           </ul>
         </div>
 

@@ -4,11 +4,11 @@ import useScrollAnimation from '../hooks/useScrollAnimation';
 
 const locations = [
   { icon: Route, title: 'Yamuna Expressway', distance: '5 min', detail: 'A seamless NCR-to-Agra connection' },
-  { icon: Plane, title: 'Noida International Airport', distance: '19 km', detail: 'As shown on the project location map' },
-  { icon: Trophy, title: 'Jaypee Sports City', distance: '0.5 km', detail: 'As shown on the project location map' },
-  { icon: GraduationCap, title: 'Galgotias University', distance: '5.9 km', detail: 'As shown on the project location map' },
-  { icon: Clapperboard, title: 'Film City, Sector 21', distance: '9 km', detail: 'As shown on the project location map' },
-  { icon: MapPinned, title: 'Buddha International Circuit', distance: '3 km', detail: 'As shown on the project location map' },
+  { icon: Plane, title: 'Noida International Airport', distance: '25 min', detail: 'Approximate travel time' },
+  { icon: Trophy, title: 'Jaypee Sports City', distance: '3 min', detail: 'Approximate travel time' },
+  { icon: GraduationCap, title: 'Galgotias University', distance: '10 min', detail: 'Approximate travel time' },
+  { icon: Clapperboard, title: 'Film City, Sector 21', distance: '15 min', detail: 'Approximate travel time' },
+  { icon: MapPinned, title: 'Buddha International Circuit', distance: '6 min', detail: 'Approximate travel time' },
 ];
 
 const LocationSection = () => {

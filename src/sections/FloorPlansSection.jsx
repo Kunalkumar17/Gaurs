@@ -138,12 +138,11 @@ const FloorPlansSection = () => {
             {floorPlans[selectedPlan].description}
           </p>
 
-          <div className="grid grid-cols-3 gap-10 border-t border-gray-200 pt-8">
+          <div className="grid grid-cols-2 gap-10 border-t border-gray-200 pt-8">
 
             {selectedPlan === '3bhk' && (
               <>
                 <Stat value="1550" label="Super Area (Sq. Ft.)" />
-                <Stat value="870.70" label="Carpet Area (Sq. Ft.)" />
                 <Stat value="218.40" label="Balcony Area (Sq. Ft.)" />
               </>
             )}
@@ -151,7 +150,6 @@ const FloorPlansSection = () => {
             {selectedPlan === '4bhk' && (
               <>
                 <Stat value="1850" label="Super Area (Sq. Ft.)" />
-                <Stat value="1056.81" label="Carpet Area (Sq. Ft.)" />
                 <Stat value="326.40" label="Balcony Area (Sq. Ft.)" />
               </>
             )}

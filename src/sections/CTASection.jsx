@@ -3,7 +3,7 @@ import { CalendarDays, CheckCircle2, Download, Phone } from 'lucide-react';
 import useScrollAnimation from '../hooks/useScrollAnimation';
 
 const CTASection = () => {
-  const phoneNumber = '917838486610';
+  const phoneNumber = '917408816734';
   const whatsappMessage = 'Hi, I Need the Brochure';
   const [ref, isVisible] = useScrollAnimation();
   const [submitted, setSubmitted] = useState(false);

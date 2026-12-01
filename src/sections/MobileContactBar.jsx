@@ -2,7 +2,7 @@ import React from "react";
 import { Phone, MessageCircle } from "lucide-react";
 
 const MobileContactBar = () => {
-  const phoneNumber = "917838486610"; 
+  const phoneNumber = "917408816734";
   const whatsappMessage = "Hi, I'm interested. Please share details.";
 
   return (

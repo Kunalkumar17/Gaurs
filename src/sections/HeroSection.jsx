@@ -10,7 +10,7 @@ const HeroSection = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
   const [formData, setFormData] = useState({ name: '', email: '', phone: '' });
   const [submitted, setSubmitted] = useState(false);
-  const phoneNumber = '917838486610';
+  const phoneNumber = '917408816734';
   const whatsappMessage = 'Hi, I Need the Brochure';
 
   useEffect(() => {
@@ -29,6 +29,7 @@ const HeroSection = () => {
   };
 
   return (
+    <>
     <section className="relative min-h-[680px] overflow-hidden bg-[#292522] text-white sm:min-h-[760px] lg:min-h-screen">
       {heroImages.map((image, index) => (
         <div key={image.src} className={`absolute inset-0 transition-opacity duration-[1600ms] ${index === currentSlide ? 'opacity-100' : 'opacity-0'}`}>
@@ -45,26 +46,27 @@ const HeroSection = () => {
           <p className="mb-6 flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.28em] text-[#ccffcc]"><span className="h-px w-10 bg-[#ccffcc]" /> Sector 22D · Yamuna Expressway</p>
           <h1 className="font-playfair text-5xl font-semibold leading-[0.98] tracking-[-0.03em] sm:text-6xl md:text-7xl lg:text-8xl">A slower life,<br /><em className="font-normal text-[#ccffcc]">beautifully lived.</em></h1>
           <p className="mt-7 max-w-xl font-montserrat text-base font-light leading-8 text-white/85 sm:text-lg">Introducing thoughtfully crafted 3 BR VRV air-conditioned homes, surrounded by calm, green possibility.</p>
-          <p className="mt-5 font-playfair text-2xl font-semibold text-[#ccffcc] sm:text-3xl">Starting from ₹1.99 Cr*</p>
+          <p className="mt-5 font-playfair text-2xl font-semibold text-[#ccffcc] sm:text-3xl">Starting from ₹1.6 Cr*</p>
           <p className="mt-5 font-montserrat text-xs font-medium uppercase tracking-[0.14em] text-white/75">UP RERA: UPRERAPRJ125342/02/2026</p>
 
+
           <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:items-center">
+            <div className="inline-flex max-w-md items-center gap-3 rounded-xl border border-[#ccffcc]/35 bg-[#263a32]/45 px-4 py-3 font-montserrat backdrop-blur-sm"><span className="font-playfair text-2xl font-semibold text-[#ccffcc]">30:70</span><span className="text-xs leading-5 text-white/85">Pay 30% now and the remaining 70% near possession.</span></div>
             <a href={`https://wa.me/${phoneNumber}?text=${encodeURIComponent(whatsappMessage)}`} target="_blank" rel="noopener noreferrer" className="inline-flex h-14 items-center justify-center gap-3 rounded-full bg-[#ccffcc] px-7 text-xs font-bold uppercase tracking-[0.15em] text-[#263a32] transition duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-[0_14px_30px_rgba(204,255,204,0.24)]"><Download size={16} /> Download brochure</a>
-            <a href="#aboutus" className="inline-flex h-14 items-center justify-center gap-2 rounded-full border border-white/45 px-7 text-xs font-bold uppercase tracking-[0.15em] text-white transition duration-300 hover:border-[#ccffcc] hover:bg-white/10"><span>Discover Eldeco</span><ArrowUpRight size={16} /></a>
           </div>
         </div>
 
-        <form id="contact-form" onSubmit={handleSubmit} className="w-full max-w-md rounded-2xl border border-white/25 bg-[#263a32]/75 p-5 shadow-[0_20px_55px_rgba(0,0,0,0.22)] backdrop-blur-md sm:p-7 lg:justify-self-end">
+        <form id="contact-form" onSubmit={handleSubmit} className="hidden w-full max-w-md rounded-2xl border border-white/25 bg-[#263a32]/75 p-5 shadow-[0_20px_55px_rgba(0,0,0,0.22)] backdrop-blur-md lg:block lg:justify-self-end lg:p-5">
           <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#ccffcc]">Get more details</p>
           <h2 className="mt-3 font-playfair text-3xl font-semibold leading-tight text-white">Find your place in Eden.</h2>
           <p className="mt-3 font-montserrat text-sm leading-6 text-white/75">Share your details and our team will contact you shortly.</p>
           <div className="mt-6 grid gap-3">
             <label className="sr-only" htmlFor="hero-name">Full name</label>
-            <input id="hero-name" type="text" name="name" placeholder="Full Name" required autoComplete="name" value={formData.name} onChange={handleChange} className="h-12 min-w-0 rounded-xl border border-white/20 bg-white px-4 font-montserrat text-sm text-[#263a32] outline-none placeholder:text-[#506159] focus:border-[#ccffcc] focus:ring-2 focus:ring-[#ccffcc]" />
+            <input id="hero-name" type="text" name="name" placeholder="Full Name" required autoComplete="name" value={formData.name} onChange={handleChange} className="h-10 min-w-0 rounded-xl border border-white/20 bg-white px-4 font-montserrat text-sm text-[#263a32] outline-none placeholder:text-[#506159] focus:border-[#ccffcc] focus:ring-2 focus:ring-[#ccffcc]" />
             <label className="sr-only" htmlFor="hero-email">Email address</label>
-            <input id="hero-email" type="email" name="email" placeholder="Email Address" required autoComplete="email" value={formData.email} onChange={handleChange} className="h-12 min-w-0 rounded-xl border border-white/20 bg-white px-4 font-montserrat text-sm text-[#263a32] outline-none placeholder:text-[#506159] focus:border-[#ccffcc] focus:ring-2 focus:ring-[#ccffcc]" />
+            <input id="hero-email" type="email" name="email" placeholder="Email Address" required autoComplete="email" value={formData.email} onChange={handleChange} className="h-10 min-w-0 rounded-xl border border-white/20 bg-white px-4 font-montserrat text-sm text-[#263a32] outline-none placeholder:text-[#506159] focus:border-[#ccffcc] focus:ring-2 focus:ring-[#ccffcc]" />
             <label className="sr-only" htmlFor="hero-phone">Phone number</label>
-            <input id="hero-phone" type="tel" name="phone" placeholder="Phone Number" required autoComplete="tel" value={formData.phone} onChange={handleChange} className="h-12 min-w-0 rounded-xl border border-white/20 bg-white px-4 font-montserrat text-sm text-[#263a32] outline-none placeholder:text-[#506159] focus:border-[#ccffcc] focus:ring-2 focus:ring-[#ccffcc]" />
+            <input id="hero-phone" type="tel" name="phone" placeholder="Phone Number" required autoComplete="tel" value={formData.phone} onChange={handleChange} className="h-10 min-w-0 rounded-xl border border-white/20 bg-white px-4 font-montserrat text-sm text-[#263a32] outline-none placeholder:text-[#506159] focus:border-[#ccffcc] focus:ring-2 focus:ring-[#ccffcc]" />
             <label className="flex cursor-pointer items-start gap-3 pt-1 font-montserrat text-xs leading-5 text-white/75"><input required type="checkbox" className="mt-0.5 h-4 w-4 shrink-0 accent-[#ccffcc]" /><span>I agree to the <a href="/privacy-policy" className="font-semibold text-[#ccffcc] underline underline-offset-2 hover:text-white">Privacy Policy</a> and consent to being contacted about Eldeco Echoes of Eden.</span></label>
             <button type="submit" className="mt-1 h-12 rounded-xl bg-[#ccffcc] px-6 text-xs font-bold uppercase tracking-[0.14em] text-[#263a32] transition hover:bg-white hover:shadow-md">{submitted ? 'Thank you!' : 'Submit'}</button>
           </div>
@@ -78,6 +80,24 @@ const HeroSection = () => {
         </div>
       </div>
     </section>
+    <section className="bg-[#efffec] px-6 py-8 lg:hidden">
+      <form onSubmit={handleSubmit} className="mx-auto w-full max-w-md rounded-2xl border border-[#79b990]/35 bg-white p-5 shadow-[0_14px_30px_rgba(38,58,50,0.10)] sm:p-7">
+        <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#387154]">Get more details</p>
+        <h2 className="mt-3 font-playfair text-3xl font-semibold leading-tight text-[#263a32]">Find your place in Eden.</h2>
+        <p className="mt-3 font-montserrat text-sm leading-6 text-[#506159]">Share your details and our team will contact you shortly.</p>
+        <div className="mt-6 grid gap-3">
+          <label className="sr-only" htmlFor="mobile-hero-name">Full name</label>
+          <input id="mobile-hero-name" type="text" name="name" placeholder="Full Name" required autoComplete="name" value={formData.name} onChange={handleChange} className="h-12 min-w-0 rounded-xl border border-[#79b990]/35 bg-white px-4 font-montserrat text-sm text-[#263a32] outline-none placeholder:text-[#506159] focus:border-[#387154] focus:ring-2 focus:ring-[#ccffcc]" />
+          <label className="sr-only" htmlFor="mobile-hero-email">Email address</label>
+          <input id="mobile-hero-email" type="email" name="email" placeholder="Email Address" required autoComplete="email" value={formData.email} onChange={handleChange} className="h-12 min-w-0 rounded-xl border border-[#79b990]/35 bg-white px-4 font-montserrat text-sm text-[#263a32] outline-none placeholder:text-[#506159] focus:border-[#387154] focus:ring-2 focus:ring-[#ccffcc]" />
+          <label className="sr-only" htmlFor="mobile-hero-phone">Phone number</label>
+          <input id="mobile-hero-phone" type="tel" name="phone" placeholder="Phone Number" required autoComplete="tel" value={formData.phone} onChange={handleChange} className="h-12 min-w-0 rounded-xl border border-[#79b990]/35 bg-white px-4 font-montserrat text-sm text-[#263a32] outline-none placeholder:text-[#506159] focus:border-[#387154] focus:ring-2 focus:ring-[#ccffcc]" />
+          <label className="flex cursor-pointer items-start gap-3 pt-1 font-montserrat text-xs leading-5 text-[#506159]"><input required type="checkbox" className="mt-0.5 h-4 w-4 shrink-0 accent-[#387154]" /><span>I agree to the <a href="/privacy-policy" className="font-semibold text-[#387154] underline underline-offset-2 hover:text-[#263a32]">Privacy Policy</a> and consent to being contacted about Eldeco Echoes of Eden.</span></label>
+          <button type="submit" className="mt-1 h-12 rounded-xl bg-[#ccffcc] px-6 text-xs font-bold uppercase tracking-[0.14em] text-[#263a32] transition hover:bg-[#b7f5b7] hover:shadow-md">{submitted ? 'Thank you!' : 'Submit'}</button>
+        </div>
+      </form>
+    </section>
+    </>
   );
 };
 

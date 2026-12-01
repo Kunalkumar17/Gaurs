@@ -2,7 +2,7 @@ import { useState } from 'react';
 import Form from '../components/Form';
 
 const homes = [
-  { title: '3 BHK', size: '1550 sq ft', price: '₹1.99 Cr*', image: '/eldeco/plans/floor-plan-3bhk-2t.png' },
+  { title: '3 BHK', size: '1550 sq ft', price: '₹1.6 Cr*', image: '/eldeco/plans/floor-plan-3bhk-2t.png' },
   { title: '3 BHK, larger', size: '1850 sq ft', price: 'On request', image: '/eldeco/plans/floor-plan-3bhk-3t.png' },
 ];
 
